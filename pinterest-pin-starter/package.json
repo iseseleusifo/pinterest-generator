@@ -1,0 +1,12 @@
+{
+  "name": "pinterest-pin-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node src/generate.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
